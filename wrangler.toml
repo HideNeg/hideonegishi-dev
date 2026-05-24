@@ -1,0 +1,8 @@
+name = "hideonegishi-dev"
+compatibility_date = "2026-05-24"
+
+# 静的ファイル (index.html 等) をそのまま配信する Workers + Static Assets 構成
+# Worker script は使わないので main = なし
+[assets]
+directory = "./"
+not_found_handling = "404-page"
