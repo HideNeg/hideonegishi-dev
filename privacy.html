@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hideo Negishi</title>
+  <meta name="description" content="Privacy policy for personal-cc-tools, a personal command-line tool by Hideo Negishi." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hideonegishi.dev/privacy" />
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --fg: #1a1a1a;
+      --muted: #6b6b6b;
+      --accent: #037f00;
+      --max-width: 40rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0a0a0a; --fg: #ededed; --muted: #9a9a9a; --accent: #5fd35a; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; }
+    body {
+      background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.7; padding: 3rem 1.5rem 5rem;
+    }
+    main { max-width: var(--max-width); margin: 0 auto; }
+    h1 { font-size: 1.6rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
+    h2 { font-size: 1.05rem; font-weight: 600; margin: 2rem 0 0.6rem; }
+    p, li { margin-bottom: 0.7rem; }
+    ul { padding-left: 1.2rem; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+    footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">personal-cc-tools · Last updated: September 4, 2026</p>
+
+    <h2>What this application is</h2>
+    <p>
+      <strong>personal-cc-tools</strong> is a private command-line tool written and used by
+      Hideo Negishi. It runs only on his own computer. It is not distributed, not sold, and
+      has no other users. Its purpose is to read his own email, calendar, and website
+      analytics so they can be summarised in one place.
+    </p>
+
+    <h2>What data it accesses</h2>
+    <p>With the owner's explicit consent through Google's OAuth screen, the tool requests:</p>
+    <ul>
+      <li><code>gmail.readonly</code> — reading the owner's own email, to search for messages by keyword.</li>
+      <li><code>calendar.readonly</code> and <code>calendar.events</code> — reading the owner's own calendar, and moving the owner's own events when he asks.</li>
+      <li><code>analytics.readonly</code> — reading traffic figures for a website the owner operates.</li>
+    </ul>
+
+    <h2>How the data is handled</h2>
+    <ul>
+      <li>Data is read on demand and shown on the owner's own screen.</li>
+      <li>Nothing is uploaded to any server operated by the developer. There is no server.</li>
+      <li>Nothing is sold, shared, or transferred to any third party.</li>
+      <li>Nothing is used for advertising, profiling, or training machine-learning models.</li>
+      <li>OAuth tokens are stored only in the owner's home directory, readable by his account alone.</li>
+    </ul>
+
+    <h2>Retention</h2>
+    <p>
+      The tool keeps no database. Short-lived caches held in memory are discarded when the
+      program exits. Access can be revoked at any time from
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions</a>,
+      which immediately stops all access.
+    </p>
+
+    <h2>Limited Use disclosure</h2>
+    <p>
+      This application's use of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy:
+      <a href="mailto:hideo.negishi@showtengai.com">hideo.negishi@showtengai.com</a>
+    </p>
+
+    <footer>
+      <p><a href="/">← hideonegishi.dev</a> · <a href="/terms">Terms of Service</a></p>
+    </footer>
+  </main>
+</body>
+</html>
