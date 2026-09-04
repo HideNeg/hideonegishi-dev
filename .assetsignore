@@ -1,0 +1,12 @@
+# ⚠️⭐ wrangler.toml の [assets] は directory = "./" なので、
+# **書いてあるもの以外は全部そのまま公開される**。
+# 実際に /.git/config が HTTP 200 で外から読めていた（2026-09-04 に発見）。
+# リポジトリの履歴ごと誰でも取れる状態だったので、ここで除く。
+.git
+.git/**
+.wrangler
+.wrangler/**
+.gitignore
+.assetsignore
+README.md
+wrangler.toml
